@@ -1,0 +1,12 @@
+{
+  "suppliers": ["SUP-01", "SUP-02"],
+  "invoices": [
+    {
+      "invoiceId": "INV-100",
+      "supplierId": "SUP-01",
+      "supplierInvoiceNumber": "JAN-004",
+      "amountCents": 25000,
+      "currency": "USD"
+    }
+  ]
+}
